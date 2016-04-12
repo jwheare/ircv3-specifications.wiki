@@ -62,3 +62,11 @@ https://github.com/ircv3/ircv3-specifications/blob/master/extensions/extended-jo
 Similar as above, problems making a relatively simple change to an existing message:
 
 https://github.com/ircv3/ircv3-specifications/pull/206
+
+Can't modify the format of an existing ISUPPORT token without caps:
+
+https://github.com/ircv3/ircv3-specifications/pull/250#issuecomment-197229534
+
+Excerpt (conclusion), please read the entire discussion starting with the linked commented above for context.
+
+> Clients released before this specification can't figure out "which version is which" because they expect a single integer as the value of the ISUPPORT token.
