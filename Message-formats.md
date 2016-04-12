@@ -51,5 +51,5 @@ Specification having to define comma separated list of key-value pairs for the c
 
 https://github.com/ircv3/ircv3-specifications/blob/master/core/sts-3.3.md#details
 >
-When enabled, the capability has a REQUIRED value: a comma (,) separated list of tokens. Each token is a key which may have a value attached. If there is a value attached, the value is separated from the key by a =. That is, <key>[=<value>][,<key2>[=<value2>][,<keyN>[=<valueN>]]]. Keys specified in this document MUST only occur at most once.
+When enabled, the capability has a REQUIRED value: a comma (`,`) separated list of tokens. Each token is a key which may have a value attached. If there is a value attached, the value is separated from the key by a =. That is, `<key>[=<value>][,<key2>[=<value2>][,<keyN>[=<valueN>]]]`. Keys specified in this document MUST only occur at most once.
 
