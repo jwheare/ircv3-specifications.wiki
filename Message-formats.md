@@ -40,6 +40,11 @@ https://gist.github.com/kaniini/cfbde75b3c9c9a03657ebb30cb18904a
 
 Even though a format may support more complex data types, message arguments and tag key/values will need to be representable as strings to maintain backwards compatibility with the existing rfc1459+tags format. That said, other parts of the message framing may take advantage of complex types.
 
-# More Examples
+# Example limitations of the current protocol
 
-TODO
+https://github.com/ircv3/ircv3-specifications/issues/219#issue-132964628
+>
+Metadata lists (RPL_KEYVALUE) are incredibly verbose with significant amounts of metadata. Ideally, listing metadata should come in as few a set of messages as possible (it’s flawed in other ways, but think of RPL_NAMEREPLY and friends) to limit bandwidth use.
+Comment: May need a new transport protocol or limitations on keys/values. Perhaps we just accept this as a limitation of the protocol and move on with life.
+
+
