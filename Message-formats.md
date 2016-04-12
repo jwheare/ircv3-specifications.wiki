@@ -1,6 +1,6 @@
 | feature | rfc1459+tags | ircstrings | json |
 |-----------------|-----------------------------------------------------------|--------------------------------------|-----------------------------------|
-| **Parsing** | often incorrectly parsed | simple parsing format | readily available parsers |
+| **Parsing** | seemingly simple parsing rules with complex edge cases | simple parsing rules | well-defined, readily available parsers |
 | **Verbosity** | compact | compact | verbose |
 | **Data types** | string only | string only (potentially extensible) | range of data types |
 | **String escaping** | many reserved in strings ( (whitespace), :, \r, \n and @) | no reserved characters in strings | defined escaping rules in strings |
