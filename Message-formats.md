@@ -58,3 +58,7 @@ Caps have to be negotiated to introduce new fields to existing messages:
 https://github.com/ircv3/ircv3-specifications/blob/master/extensions/extended-join-3.1.md
 
 > When enabled, the JOIN message will designate the account name of the user when they join a channel.
+
+Similar as above, problems making a relatively simple change to an existing message:
+
+https://github.com/ircv3/ircv3-specifications/pull/206
