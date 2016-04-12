@@ -47,4 +47,9 @@ https://github.com/ircv3/ircv3-specifications/issues/219#issue-132964628
 Metadata lists (RPL_KEYVALUE) are incredibly verbose with significant amounts of metadata. Ideally, listing metadata should come in as few a set of messages as possible (it’s flawed in other ways, but think of RPL_NAMEREPLY and friends) to limit bandwidth use.
 Comment: May need a new transport protocol or limitations on keys/values. Perhaps we just accept this as a limitation of the protocol and move on with life.
 
+Specification having to define comma separated list of key-value pairs for the cap value:
+
+https://github.com/ircv3/ircv3-specifications/blob/master/core/sts-3.3.md#details
+>
+When enabled, the capability has a REQUIRED value: a comma (,) separated list of tokens. Each token is a key which may have a value attached. If there is a value attached, the value is separated from the key by a =. That is, <key>[=<value>][,<key2>[=<value2>][,<keyN>[=<valueN>]]]. Keys specified in this document MUST only occur at most once.
 
