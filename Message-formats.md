@@ -22,6 +22,7 @@ https://gist.github.com/kaniini/cfbde75b3c9c9a03657ebb30cb18904a
 ```
 
 ## json
+(`tags`, `prefix`, `command`, `args` are used as examples, this format is not formally defined yet)
 ```json
 {
   "tags": {
