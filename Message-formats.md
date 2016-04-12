@@ -16,6 +16,7 @@ Even though a format may support more complex data types, message arguments and 
 ```
 
 # ircstrings
+https://gist.github.com/kaniini/cfbde75b3c9c9a03657ebb30cb18904a
 ```
 29@time=2011-10-19T16:40:51.620Z,15@account=account,22:nick!~user@example.com,7:PRIVMSG,9:#offtopic,8:hi there.
 ```
