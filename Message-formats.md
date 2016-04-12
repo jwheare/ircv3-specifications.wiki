@@ -53,3 +53,8 @@ https://github.com/ircv3/ircv3-specifications/blob/master/core/sts-3.3.md#detail
 >
 When enabled, the capability has a REQUIRED value: a comma (`,`) separated list of tokens. Each token is a key which may have a value attached. If there is a value attached, the value is separated from the key by a =. That is, `<key>[=<value>][,<key2>[=<value2>][,<keyN>[=<valueN>]]]`. Keys specified in this document MUST only occur at most once.
 
+Caps have to be negotiated to introduce new fields to existing messages:
+
+https://github.com/ircv3/ircv3-specifications/blob/master/extensions/extended-join-3.1.md
+
+> When enabled, the JOIN message will designate the account name of the user when they join a channel.
