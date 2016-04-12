@@ -6,6 +6,8 @@
 | **String escaping** | many reserved in strings ( (whitespace), :, \r, \n and @) | no reserved characters in strings | defined escaping rules in strings |
 | **Length prefixed** | potentially per line | per fragment | potentially per line |
 
+TODO more pros/cons
+
 # Compatibility considerations
 
 Even though a format may support more complex data types, message arguments and tag key/values will need to be representable as strings to maintain backwards compatibility with the existing rfc1459+tags format. That said, other parts of the message framing may take advantage of complex types.
