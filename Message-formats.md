@@ -8,10 +8,6 @@
 
 TODO more pros/cons
 
-# Compatibility considerations
-
-Even though a format may support more complex data types, message arguments and tag key/values will need to be representable as strings to maintain backwards compatibility with the existing rfc1459+tags format. That said, other parts of the message framing may take advantage of complex types.
-
 ## rfc1459+tags
 ```
 @time=2011-10-19T16:40:51.620Z;account=account :nick!~user@example.com PRIVMSG #offtopic :hi there.\r\n
@@ -39,6 +35,10 @@ https://gist.github.com/kaniini/cfbde75b3c9c9a03657ebb30cb18904a
   ]
 }
 ```
+
+# Compatibility considerations
+
+Even though a format may support more complex data types, message arguments and tag key/values will need to be representable as strings to maintain backwards compatibility with the existing rfc1459+tags format. That said, other parts of the message framing may take advantage of complex types.
 
 # More Examples
 
